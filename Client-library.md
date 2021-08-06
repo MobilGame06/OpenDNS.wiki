@@ -1,10 +1,10 @@
 Code Snippets
-local dns = require('dns') -- import the libary
+local dns = require('dns') -- import the library
 
 dns.setAddress('ADRESS') -- sets the DNS server address
-dns.setPort(404) --set the DNS Server port (default is 404)
+dns.setPort(404) -- sets the DNS Server port (default is 404)
 
-dns.lookuo('NAME') -- look up a DNS and return the saved address as string. nil if there is no address false when the dns server could not be reached.
+dns.lookup('NAME') -- looks up a DNS and return the saved address as string. nil if there is no address false when the dns server could not be reached.
 
 
 
@@ -12,7 +12,7 @@ dns.lookuo('NAME') -- look up a DNS and return the saved address as string. nil 
 
 Sample:
 
-_-- This prints the address or write if the addres exist or the server is down_
+_-- This prints the address or write if the address exists or the server is down
 _local dns = require('dns') -- import the libary_
  
 _dns.setAddress('4d2e4c6c-b70b-42b0-85db-d3ea1b27b3c0') -- sets the DNS server address_
