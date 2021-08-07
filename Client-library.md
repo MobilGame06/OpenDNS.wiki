@@ -18,7 +18,7 @@ _-- This prints the address or write if the address exists or the server is down
 _local dns = require('dns') -- import the libary_
  
 _dns.setAddress('4d2e4c6c-b70b-42b0-85db-d3ea1b27b3c0') -- sets the DNS server address_
-_dns.setPort(42069) -- sets the DNS server port, the default is 42069_
+_dns.setPort(404) -- sets the DNS server port, the default is 404_
  
 _reply = dns.lookup('tutorial') -- look up a dns, in this case "tutorial" points to some address_
 _-- will return nil if there is no address corresponding to that dns_
