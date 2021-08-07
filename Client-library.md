@@ -3,6 +3,7 @@ Code Snippets
 **local dns = require('dns') -- import the library**
 
 **dns.setAddress('ADRESS') -- sets the DNS server address**
+
 **dns.setPort(404) -- sets the DNS Server port (default is 404)**
 
 **dns.lookup('NAME') -- looks up a DNS and return the saved address as string. nil if there is no address false when the dns server could not be reached.**
