@@ -15,6 +15,7 @@ Code Snippets
 Sample:
 
 _-- This prints the address or write if the address exists or the server is down_
+
 _local dns = require('dns') -- import the libary_
  
 _dns.setAddress('4d2e4c6c-b70b-42b0-85db-d3ea1b27b3c0') -- sets the DNS server address_
