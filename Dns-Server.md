@@ -3,3 +3,5 @@ To create a new entry open the create.lua. First type the name you want to give 
 Commandlist:
 * reboot = Reboots the pc (don't start the server automatic)
 * stop = Shutdown the pc
+* help = Shows all commands
+* reload = Reloads the config
