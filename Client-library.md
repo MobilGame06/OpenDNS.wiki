@@ -14,23 +14,23 @@ Code Snippets
 
 Sample:
 
-_-- This prints the address or write if the address exists or the server is down_
+-- This prints the address or write if the address exists or the server is down
 
-_local dns = require('dns') -- import the libary_
+local dns = require('dns') -- import the libary
  
-_dns.setAddress('4d2e4c6c-b70b-42b0-85db-d3ea1b27b3c0') -- sets the DNS server address_
+dns.setAddress('4d2e4c6c-b70b-42b0-85db-d3ea1b27b3c0') -- sets the DNS server address
 
-_dns.setPort(404) -- sets the DNS server port, the default is 404_
+dns.setPort(404) -- sets the DNS server port, the default is 404
  
-_reply = dns.lookup('tutorial') -- look up a dns, in this case "tutorial" points to some address_
-_-- will return nil if there is no address corresponding to that dns_
-_-- will return false if the DNS server could not be reached_
-_-- will return string that contains the address for that DNS if everything went right_
+reply = dns.lookup('tutorial') -- look up a dns, in this case "tutorial" points to some address
+-- will return nil if there is no address corresponding to that dns
+-- will return false if the DNS server could not be reached
+-- will return string that contains the address for that DNS if everything went right
 
-_if reply == nil then_
-  _print("Couldn't find that address.")_
-_elseif reply == false then_
-  _print("Couldn't connect to DNS server.")_
-_else_
-  _print("DNS Found! " .. reply)_
-_end_
+if reply == nil then
+  print("Couldn't find that address.")
+lseif reply == false then
+  print("Couldn't connect to DNS server.")
+else
+  print("DNS Found! " .. reply)
+end
