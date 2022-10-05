@@ -5,6 +5,7 @@ A Dns System for OpenOpencomputers
 # Installation
 <pre><code>pastebin run phwxycT3
 </code></pre>
+or via [Och-Installer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/)
 
 
 # Requirements
